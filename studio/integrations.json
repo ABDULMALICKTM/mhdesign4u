@@ -1,0 +1,130 @@
+[
+  {
+    "id": "openai",
+    "name": "OpenAI",
+    "category": "AI",
+    "description": "Reasoning, text, image and coding models.",
+    "auth": "API key",
+    "url": "https://platform.openai.com/api-keys"
+  },
+  {
+    "id": "anthropic",
+    "name": "Anthropic Claude",
+    "category": "AI",
+    "description": "Long-context analysis and coding assistants.",
+    "auth": "API key",
+    "url": "https://console.anthropic.com/"
+  },
+  {
+    "id": "gemini",
+    "name": "Google Gemini",
+    "category": "AI",
+    "description": "Multimodal models, research and generation.",
+    "auth": "API key",
+    "url": "https://aistudio.google.com/app/apikey"
+  },
+  {
+    "id": "openrouter",
+    "name": "OpenRouter",
+    "category": "AI",
+    "description": "Route requests across multiple model providers.",
+    "auth": "API key",
+    "url": "https://openrouter.ai/keys"
+  },
+  {
+    "id": "huggingface",
+    "name": "Hugging Face",
+    "category": "AI",
+    "description": "Open models, inference endpoints and datasets.",
+    "auth": "Access token",
+    "url": "https://huggingface.co/settings/tokens"
+  },
+  {
+    "id": "figma",
+    "name": "Figma",
+    "category": "Design",
+    "description": "Design files, variables, components and handoff.",
+    "auth": "OAuth / API",
+    "url": "https://www.figma.com/developers/api"
+  },
+  {
+    "id": "google-fonts",
+    "name": "Google Fonts",
+    "category": "Design",
+    "description": "Typography discovery and font pairing.",
+    "auth": "Public API",
+    "url": "https://developers.google.com/fonts/docs/developer_api"
+  },
+  {
+    "id": "canva",
+    "name": "Canva",
+    "category": "Creative",
+    "description": "Brand templates, social assets and presentations.",
+    "auth": "OAuth / app",
+    "url": "https://www.canva.dev/"
+  },
+  {
+    "id": "adobe",
+    "name": "Adobe",
+    "category": "Creative",
+    "description": "Creative Cloud assets and document workflows.",
+    "auth": "OAuth / app",
+    "url": "https://developer.adobe.com/"
+  },
+  {
+    "id": "unsplash",
+    "name": "Unsplash",
+    "category": "Creative",
+    "description": "Search photography for creative projects.",
+    "auth": "API key",
+    "url": "https://unsplash.com/developers"
+  },
+  {
+    "id": "pexels",
+    "name": "Pexels",
+    "category": "Creative",
+    "description": "Photo and video discovery for project assets.",
+    "auth": "API key",
+    "url": "https://www.pexels.com/api/"
+  },
+  {
+    "id": "github",
+    "name": "GitHub",
+    "category": "Development",
+    "description": "Repositories, branches, pull requests and issues.",
+    "auth": "OAuth / app",
+    "url": "https://github.com/settings/apps"
+  },
+  {
+    "id": "supabase",
+    "name": "Supabase",
+    "category": "Development",
+    "description": "Database, authentication, storage and functions.",
+    "auth": "Project URL + key",
+    "url": "https://supabase.com/dashboard"
+  },
+  {
+    "id": "vercel",
+    "name": "Vercel",
+    "category": "Development",
+    "description": "Deploy previews, production releases and domains.",
+    "auth": "OAuth / token",
+    "url": "https://vercel.com/account/tokens"
+  },
+  {
+    "id": "n8n",
+    "name": "n8n",
+    "category": "Automation",
+    "description": "Connect APIs and automate repeatable workflows.",
+    "auth": "Webhook / API",
+    "url": "https://docs.n8n.io/api/"
+  },
+  {
+    "id": "notion",
+    "name": "Notion",
+    "category": "Automation",
+    "description": "Project docs, specs, notes and knowledge bases.",
+    "auth": "OAuth / integration",
+    "url": "https://www.notion.so/profile/integrations"
+  }
+]
