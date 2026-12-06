@@ -1,0 +1,35 @@
+name: Studio foundation checks
+on:
+  push:
+    branches:
+      - feat/mhdesign4u-studio-mvp
+    paths:
+      - "studio/**"
+      - ".github/workflows/studio-check.yml"
+  pull_request:
+    paths:
+      - "studio/**"
+  workflow_dispatch:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: studio
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm test
+      - name: Smoke-test local server
+        run: |
+          npm run dev > /tmp/mh-studio.log 2>&1 &
+          SERVER_PID=$!
+          trap 'kill $SERVER_PID' EXIT
+          for i in $(seq 1 20); do
+            if curl -fsS http://127.0.0.1:4173/ > /dev/null; then break; fi
+            sleep 1
+          done
+          curl -fsS http://127.0.0.1:4173/ | grep -q "MHDesign4U Studio"
+          curl -fsS http://127.0.0.1:4173/integrations.json | node -e "let s='';process.stdin.on('data',d=>s+=d).on('end',()=>{const x=JSON.parse(s);if(x.length!==16)process.exit(1);console.log('Validated '+x.length+' integration records')})"
